@@ -1,0 +1,48 @@
+candidate:
+  education:
+    - degree: "Curso / Período"
+      institution: "Instituição"
+      location: "Cidade, UF"
+      status: "in_progress"
+  languages:
+    portuguese: "Nativo"
+    english: "Intermediário"
+  target_roles:
+    - "Estágio em Engenharia / Dados"
+    - "Desenvolvedor Júnior"
+  seniority_allowed: ["Estágio", "Intern", "Trainee", "Técnico", "Júnior", "Junior"]
+  location_policy:
+    home_city: "Cidade, UF"
+    allowed_work_modes:
+      - "Remoto (Brasil ou LATAM)"
+      - "Presencial/Híbrido exclusivamente na cidade-base"
+    rejected_work_modes:
+      - "Presencial/Híbrido em outras cidades"
+  core_skills:
+    programming: ["Python", "C", "C++"]
+  experience_summary:
+    - "Resumo objetivo das experiências relevantes."
+
+selection_policy:
+  min_match_score: 75
+  hard_disqualifiers:
+    - "Vaga presencial ou híbrida fora da cidade-base."
+    - "Senioridade Pleno consolidado, Sênior, Staff ou gestão."
+  scoring_guidance:
+    - "90-100: Alta aderência técnica + localidade e senioridade compatíveis."
+    - "75-89: Boa aderência técnica + sem bloqueadores."
+    - "0-74: Desalinhamento técnico, de localidade ou de senioridade."
+
+deterministic_filters:
+  required_any_keywords: ["python", "c++", "dados", "embarcados", "firmware"]
+  skip_keywords: ["sênior", "senior", "staff engineer", "principal engineer", "tech lead", "gerente", "diretor"]
+  blocked_companies: []
+
+sources:
+  greenhouse_slugs: []
+  lever_slugs: []
+  ashby_slugs: []
+  linkedin_search_urls:
+    - "https://www.linkedin.com/jobs/search/?keywords=Python%20Junior&location=Brasil&f_WT=2&f_TPR=r1209600&sortBy=DD"
+  indeed_search_urls:
+    - "https://br.indeed.com/jobs?q=python+junior&l=Remoto&fromage=14"
